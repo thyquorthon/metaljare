@@ -39,6 +39,7 @@ address: Carrer de Lleó, 33, 08911 Badalona, Barcelona
 position: 41.44925, 2.24717
 maps: https://maps.app.goo.gl/zrwE1ceK5UNTLbgM6
 rating: 5
+visited: 2026-09-25
 tags: carta extensa, tapas, catas
 instagram: 4pedres
 description: Precioso lugar con carta muy extensa y con gran variedad. Se puede comprar también.

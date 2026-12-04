@@ -42,6 +42,7 @@ Ales Agullons,Runa,missing
 Ales Agullons,Sant Joan Cask,missing
 Ales Agullons,Singlot,posted
 Ales Agullons,Soma Duo IPA ,missing
+Ales Agullons,Terrer,wip
 Ales Agullons,Vicens Drum,missing
 Alesmith,Speedway Stout,posted
 Alhambra,1925,missing
@@ -131,6 +132,7 @@ Barcelona Beer company,La niña barbuda,posted
 Barcelona Beer Company,Piquenbauer,missing
 Barcelona beer company,Sr lobo,posted
 Barcino,Gotic Ale,posted
+Barret,Floppy,wip
 Barsseurs de gaye,De Goudale Grand Cru,posted
 Basqueland,Affogato,posted
 Basqueland,Arraun,posted
@@ -176,6 +178,8 @@ Basqueland,syrup city,posted
 Basqueland,Time Stretch,posted
 Basqueland,Waffle Supreme,posted
 batista,lager,posted
+BdeGust,BdeBeeR,wip
+BdeGust,BdeGust,wip
 Beer & Art,Gotica,posted
 Beer & Art,La Rambla de Badalona,posted
 Beer & Art,Murtra,posted
@@ -200,6 +204,7 @@ Birra Messina,Cristalli di Sale,posted
 Birra08,08012 Gracia,posted
 Birra08,08015 eixample ,missing
 Birra08,el jardí de l'ateneu,posted
+Birra08,Mescladis,wip
 Birra08,Sala Becket Brown Ale,posted
 Birres Ribbes,Fuck Trump,missing
 Birres Ribbes,La Belga,missing
@@ -285,6 +290,7 @@ brouwerij de block,Satan Red,posted
 Brouwerij De Dochter van de Korenaar,Sans Perdon,posted
 Brouwerij Haacht,Blanche Super 8,posted
 brouwerij haacht,Tongerlo,posted
+Brouwerij Het Nest,SchuppenBoer Grand Cru,wip
 brouwerij huyghe,Blanche des Neiges,posted
 Brouwerij Verhaeghe,Duchesse Chocolate Cherry,posted
 Browar Perun,Behemoth Profanum Black IPA,posted
@@ -444,12 +450,15 @@ Doce Setenta,IPA,posted
 Dolina,Lager (personalizada Jare),posted
 Dos equis xx,Lager Especial,posted
 Doskiwis Brewing,Astroplane,posted
+Doskiwis Brewing,Lit,wip
 Doskiwis Brewing,Sunny Nelson,posted
+Doskiwis Brewing,Sunny Nelson,wip
 DouGall's,942,posted
 DouGall's,Barleywine Pedro Ximénez,posted
 DouGall's,Fishman,posted
 DouGall's,IPA 4,posted
 DouGall's,Leyenda,posted
+DouGall's,Session Stout,wip
 Dougalls,9,posted
 Drunken Bros,Bonham,posted
 drunken bros,bowie,posted
@@ -552,8 +561,10 @@ Free Lions,Big Zombie,missing
 Fuller's,London Pride,missing
 Funky Fluid,Florida Vibes Sunset,posted
 Funky Fluid,Free Gelatto Passion Fruit & Mango,posted
+Funky Fluid,Gelato Guilty Pleasure,wip
 Funky Fluid,Gelato Nero,posted
 Funky Fluid,Gelato Pastry Stout PB&J,posted
+Funky Fluid,King in Black,wip
 Gallia Paris,1890 Weiss & Versa,posted
 Gallia,Noveau Western,posted
 Garage beer,after sunrise,missing
@@ -630,6 +641,7 @@ Ichnusa,Non Filtrata,posted
 Iki Beer,lager,missing
 Ilda,Mat,posted
 In Peccatum,Lilith oporto aged,posted
+Indiano,Pachanga,wip
 Innis And Gunn,bourbon barrel aged original,posted
 Innis And Gunn,caribbean rum cask,posted
 Innis And Gunn,rum barrel aged Blood Red Sky,posted
@@ -648,6 +660,7 @@ Kilkenny,Irish Beer,missing
 Kirin,Ichiban,missing
 Klosterbrauerei,weissenohe Cannabis Club Sud,posted
 Kom beer,Milu,posted
+Konig,1973,wip
 Konig,Black,posted
 Konig,Blanche,posted
 Konig,Ludwig Weissbier Hell,missing
@@ -676,6 +689,7 @@ La Calavera brewing co,Anomia ,missing
 La Calavera brewing co,Hell To Glass,posted
 La Calavera brewing co,Medical Stout,posted
 La Calavera brewing co,No Tenim Rei,posted
+La Calavera brewing co,Poltergeist,wip
 La Calavera brewing co,Psycho,posted
 La Calavera brewing co,QueenSlayer,posted
 La Calavera brewing co,The Walking Coeliacs,posted
@@ -694,6 +708,7 @@ La Pirata,Bavard,posted
 La Pirata,Berries from barbaria,posted
 La Pirata,Black Block Bourbon Aged,posted
 La Pirata,BlackBlock,posted
+La Pirata,Bundt Cake,wip
 La Pirata,Everyday,posted
 La Pirata,Pils,posted
 La Pirata,Sansa,posted
@@ -729,6 +744,7 @@ Lanchar,Cerveza pa mipolla,missing
 Laugar,Aupa Tovarisch,posted
 Laugar,Basatia,posted
 Laugar,Block Tovarisch 2.0,posted
+Laugar,Deep Web,wip
 Laugar,Funeralopolis,posted
 Laugar,Kiskale,posted
 Laugar,Ktulu Post Mortem,posted
@@ -854,6 +870,7 @@ Naparbier,Beltz,posted
 Naparbier,Black Blade,posted
 Naparbier,Frogge ,missing
 Naparbier,Here Weizen,missing
+Naparbier,Kantaloup,wip
 Naparbier,Out of mind,posted
 Naparbier,Rivertor,posted
 Naparbier,ZZ,posted
@@ -891,6 +908,7 @@ Ogham,Hazy IPA,posted
 Ogham,Imperial Stout,posted
 Okorei,Santa Subito,posted
 Oleganer,pils,missing
+Ølgod Beer Lab,Black Widow,wip
 Oliba,empeltre,posted
 Oliba,Green Beer,posted
 Olympic brewery,Fix Hellas,posted
@@ -972,6 +990,7 @@ Reptilian,Jelou Mai name is Santiago & Smith,posted
 Reptilian,La Bestia Pelusa Mutante Versus The Pastry Reptilian,From Hell,posted
 Reptilian,Medusa,posted
 Reptilian,Megatherion,posted
+Reptilian,Nitro Stout Black Mambo,wip
 Reptilian,Niu de Corvs,missing
 Reptilian,Painettone,posted
 Reptilian,Petrodeath,posted
@@ -1017,6 +1036,7 @@ Samuel Smith,Organic Chocolate Stout,posted
 Samuel Smith,Winter Welcome,posted
 San Frutos,artesana especial,posted
 San Frutos,DH IPA,posted
+San Frutos,El Oraculo,wip
 San Frutos,Invasión,posted
 San Frutos,Oro negro,posted
 San Miguel,1516,missing
@@ -1035,6 +1055,7 @@ Sant Jordi,Brisa D' Estiu,posted
 Sant Jordi,Carbonera,posted
 Sant Jordi,La Cuca,posted
 Sant Jordi,Polvori,posted
+Sant Jordi,Tropic Suc,wip
 Santa,tostada,posted
 Sanwald,Weizen Dunkel,posted
 Sanwald,Weizen,missing
@@ -1067,6 +1088,7 @@ Sitgetana,Californication,missing
 Sitgetana,Llucifer Red Rye IPA,missing
 Sitgetana,Maricel,posted
 Sitgetana,Subur,posted
+Sitgetana,Trinitat,wip
 Sori,Dark Humor Club Bourbon Vanilla,posted
 Sori,Vanilla Cake Fever,posted
 Sori,Winter Gorilla Baltic Porter,posted
@@ -1177,8 +1199,11 @@ Whym,Monopol Swing Club,posted
 Whym,Monopol,Funk Party,posted
 Wychwood,Hobgoblin,missing
 Wychwood,Shy Giant,posted
+Wylie Brewery,Beyond The Wall,wip
 Wylie Brewery,Buchla Bongos,missing
+Wylie Brewery,Decadencia Moral,wip
 Wylie Brewery,Now Hear This,posted
+Wylie Brewery,Perpetua,wip
 Wylie Brewery,Sequential Circuits,missing
 Yakka,Don't Worry Drink Happy,missing
 Yakka,fresa,posted
