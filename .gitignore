@@ -1,6 +1,8 @@
 node_modules/
 # Raw Instagram exports contain DMs and personal data: never commit them
-exports/
+exports/*.additions.txt
+exports/*.bak.txt
+exports/*.report.txt
 *.zip
 .work/
 # Generated next to the hand-kept lists by the build
