@@ -1,0 +1,35 @@
+{
+  "brewery": {},
+  "name": {},
+  "style": {
+    "triple": "tripel",
+    "pils": "pilsner",
+    "pilsen": "pilsner",
+    "quadruppel": "quadrupel",
+    "paleale": "pale_ale",
+    "inperial_stout": "imperial_stout",
+    "sttong_dark_ale": "strong_dark_ale",
+    "pumkin_beer": "pumpkin_beer",
+    "barley_wine": "barleywine",
+    "berliner_weise": "berliner_weisse",
+    "berlineer": "berliner_weisse",
+    "lambica": "lambic",
+    "lambik": "lambic",
+    "flanders_red": "flanders_red_ale",
+    "imperial_russian_stout": "russian_imperial_stout",
+    "belgian_blonde_ale": "belgian_blond_ale",
+    "belgian_blonde": "belgian_blond_ale",
+    "tripel_belga": "tripel"
+  },
+  "country": {
+    "belgiun": "belgium",
+    "italia": "italy",
+    "letonia": "latvia"
+  },
+  "province": {
+    "vizkaya": "vizcaya",
+    "bizkaia": "vizcaya",
+    "bilbao": "vizcaya",
+    "bacelona": "barcelona"
+  }
+}

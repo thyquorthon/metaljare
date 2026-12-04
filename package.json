@@ -1,0 +1,21 @@
+{
+  "name": "mjb-instagram-site",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Static responsive site generated from an Instagram data export",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node --use-system-ca scripts/build.js",
+    "check": "node scripts/build.js --check",
+    "known": "node scripts/build.js --known-only",
+    "places": "node --use-system-ca scripts/build.js --places-only",
+    "serve": "node scripts/serve.js",
+    "flags": "node --use-system-ca scripts/fetch-flags.js",
+    "maps": "node --use-system-ca scripts/fetch-maps.js",
+    "vendor": "node --use-system-ca scripts/fetch-vendor.js",
+    "test": "node --test scripts/test/"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "hosting": {
     "site": "metaljarebeers",
-    "public": "public",
+    "public": "site",
     "ignore": [
       "firebase.json",
       "**/.*",
