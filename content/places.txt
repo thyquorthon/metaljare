@@ -43,7 +43,7 @@ visited: 2026-09-25
 tags: carta extensa, tapas, catas
 instagram: 4pedres
 description: Precioso lugar con carta muy extensa y con gran variedad. Se puede comprar también.
-beers: Basqueland,Blueberry Muffin | 4pedres,Noche De Paz | Basqueland,Boyicao | Laugar,Midnight Harvest | Agustiner Brau,Lagerbier Hell | Holsten-Brauerei,Astra Urtyp | Engorile,Drunken Donuts | Timmermans,Kriek Black Pepe | Viven,Chocolate Stout | Basqueland,Kokonesia | DouGall's,Barleywine Pedro Ximénez | Waterloo,Red Cherry | Laugar,Nimbus | Alesmith,Speedway Stout | Samuel Smith,Organic Chocolate Stout | Samuel Smith,Winter Welcome | St. Bernardus,Christmas Ale | St. Bernardus,Abt 12 | Rothaus,Heffe Weizen | Laugar,Ktulu Post Mortem | Laugar,Nimbus | Laugar,Midnight Harvest | Laugar,Basatia | Laugar,Block Tovarisch 2.0 | Freddo Fox,Head in The Sand | Norther Monk,Project Penaut Butter And Jam | Northern Monk,Northern Star
+beers: Basqueland,Blueberry Muffin | 4pedres,Noche De Paz | Basqueland,Boyicao | Laugar,Midnight Harvest | Holsten-Brauerei,Astra Urtyp | Engorile,Drunken Donuts | Timmermans,Kriek Black Pepper | Viven,Chocolate Stout | Basqueland,Kokonesia | DouGall's,Barleywine Pedro Ximénez | Waterloo,Red Cherry | Laugar,Nimbus | Alesmith,Speedway Stout | Samuel Smith,Organic Chocolate Stout | Samuel Smith,Winter Welcome | St. Bernardus,Christmas Ale | St. Bernardus,Ab 12 | Rothaus,Heffe Weizen | Laugar,Ktulu,Post Mortem | Laugar,Nimbus | Laugar,Midnight Harvest | Laugar,Basatia | Laugar,Block Tovarisch 2.0 | Norther Monk,Project Penaut Butter And Jam | Northern Monk,Northern Star
 
 id: botanics_badalona
 name: Botanics Badalona

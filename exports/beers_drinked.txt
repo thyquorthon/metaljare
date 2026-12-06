@@ -30,6 +30,7 @@ Aecht Schlenkerla,Helles Lagerbier,missing
 Aecht Schlenterla,Rauchbier Marzen,posted
 Aerts,Triple,posted
 Affligen,Blonde,missing
+Agustiner Brau,Lagerbier Hell,posted
 Aktien,Dunkel,missing
 Aktien,Pils,posted
 Aktien,Steingadener,missing
@@ -452,7 +453,6 @@ Dos equis xx,Lager Especial,posted
 Doskiwis Brewing,Astroplane,posted
 Doskiwis Brewing,Lit,wip
 Doskiwis Brewing,Sunny Nelson,posted
-Doskiwis Brewing,Sunny Nelson,wip
 DouGall's,942,posted
 DouGall's,Barleywine Pedro Ximénez,posted
 DouGall's,Fishman,posted
@@ -519,12 +519,12 @@ Espinaler,Cerveza De Taberna,posted
 Estelada,lager,missing
 Estrella de Galicia,1906 black coupage,posted
 Estrella de Galicia,1906 Especial,posted
-Estrella de Galicia,1906 Oharas galician irish red ale,missing
 Estrella de Galicia,1906 Red Vintage,posted
 Estrella de Galicia,Clasica,missing
 Estrella de Galicia,de Navidad 2022,posted
 Estrella de Galicia,de Navidad,posted
 Estrella de Galicia,Estrella del Camino,posted
+Estrella de Galicia,Oharas,Galician Irish Red Ale,posted
 Estrella de Galicia,receta original,posted
 Estrella de Galicia,Rivera Reposada,posted
 Estrella de Galicia,Summer Fresh Ale,posted
@@ -1146,7 +1146,7 @@ Tibidabo,Pop ink,posted
 Tiger,lager,posted
 Timmermans,Faro,posted
 Timmermans,Framboise,missing
-Timmermans,Kriek Black Pepe,posted
+Timmermans,Kriek Black Pepper,posted
 Timmermans,Peche,missing
 To øl,Cloud 9 Wit,posted
 Trabucaire,Ale Craft,missing
