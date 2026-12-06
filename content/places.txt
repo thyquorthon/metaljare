@@ -76,3 +76,35 @@ website: https://www.collonut.com/els-nostres-collonuts/badalona/
 instagram: collonutbcn
 description: Vermuteria con buena seleccion de artesanales y belgas en botella.
 beers: Limburgse,Witte | Limburgse,Witte Lemon | Brouwerij Cornelissen,Vesper | Browerij Cornelissen,King Mule | Caleya,Asturies Pale Ale
+
+id: dosrombos
+name: DosRombos
+type: taproom
+country: spain
+province: barcelona
+city: Badalona
+address: Carrer Isidre Nonell, 9, 08915 Badalona, Barcelona
+position: 41.45895, 2.26129
+maps: https://maps.app.goo.gl/4PKH3izwx8enZdGt7
+rating: 5
+tags: conciertos,taproom,sala de fiestas,estraperlo
+website: https://dosrombos.club/
+instagram: dosrombos
+description: Sala de conciertos y eventos con taproom de cerveza artesana local. El antiguo Estraperlo.
+beers: Ales Agullons,Maduixot | Ales Agullons,Singlot | Le Sec,Dougalls,Beer Religion | La Pirata,Tackle |
+
+id: maresmebrewery
+name: Maresme brewery
+type: brewpub
+country: spain
+province: barcelona
+city: Badalona
+address: Carrer del Torrent Vallmajor, 55, 08915 Badalona, Barcelona
+position: 41.45991, 2.26012
+maps: https://maps.app.goo.gl/v115cTjGKkfgr6MZ9
+rating: 5
+tags: fabrica, brasa, eventos, visita guidada
+website: https://www.maresmebrewery.com/pages/fabrica-de-cervesa-badalona
+instagram: maresmebrewery
+description: Fabrica de cerveza con restaurante con brasa Josper y eventos musicales y de cerveza.
+beers: Maresme Brewery,Baias Garagadoa,laser | Espiga,Maresme Brewery,Serving Hops
