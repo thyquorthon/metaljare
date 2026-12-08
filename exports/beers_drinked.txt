@@ -1088,7 +1088,7 @@ Sitgetana,Californication,missing
 Sitgetana,Llucifer Red Rye IPA,missing
 Sitgetana,Maricel,posted
 Sitgetana,Subur,posted
-Sitgetana,Trinitat,wip
+Sitgetana,Trinitat,posted
 Sori,Dark Humor Club Bourbon Vanilla,posted
 Sori,Vanilla Cake Fever,posted
 Sori,Winter Gorilla Baltic Porter,posted

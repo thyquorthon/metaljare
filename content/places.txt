@@ -108,3 +108,19 @@ website: https://www.maresmebrewery.com/pages/fabrica-de-cervesa-badalona
 instagram: maresmebrewery
 description: Fabrica de cerveza con restaurante con brasa Josper y eventos musicales y de cerveza.
 beers: Maresme Brewery,Baias Garagadoa,laser | Espiga,Maresme Brewery,Serving Hops
+
+id: jardins_del_retiro_sitges
+name: Jardins del Retiro - Sitges
+type: restaurante
+country: spain
+province: barcelona
+city: Sitges
+address: Carrer d'Angel Vidal, 17, 08870 Sitges, Barcelona
+position: 41.23682, 1.81111
+maps: https://maps.app.goo.gl/MU4Py5aMXwxJZjxs8
+rating: 4
+visited: 2026-12-06
+tags: Restaurante, tapas, jardin
+instagram: elsjardinsdelretiro
+description: Restaurante de tapas con jardín gestionado por la gnete de El Cable. Bonito y con cervezas de La Sitgetana.
+beers: la_sitgetana,trinitat
