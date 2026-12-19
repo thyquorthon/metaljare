@@ -46,7 +46,7 @@ Ales Agullons,Soma Duo IPA ,missing
 Ales Agullons,Terrer,wip
 Ales Agullons,Vicens Drum,missing
 Alesmith,Speedway Stout,posted
-Alhambra,1925,missing
+Alhambra,1925,wip
 Alhambra,Amontillado,posted
 Alhambra,Baltic Porter,posted
 Alhambra,Barrica de Ron Granadino,posted
@@ -317,7 +317,7 @@ Bryggeriet Refsvindige,Kaskade,missing
 Budejovicky,Budvar,Bdark,posted
 Budejovicky,Pils,missing
 Budvar,Pilsner,posted
-Budweiser,pils,missing
+Budweiser,pils,wip
 Buffi,lager,posted
 Bush,Amber,missing
 Byra,Coffe Stout 03,posted
@@ -520,7 +520,7 @@ Estelada,lager,missing
 Estrella de Galicia,1906 black coupage,posted
 Estrella de Galicia,1906 Especial,posted
 Estrella de Galicia,1906 Red Vintage,posted
-Estrella de Galicia,Clasica,missing
+Estrella de Galicia,Clasica,wip
 Estrella de Galicia,de Navidad 2022,posted
 Estrella de Galicia,de Navidad,posted
 Estrella de Galicia,Estrella del Camino,posted
@@ -660,7 +660,7 @@ Kilkenny,Irish Beer,missing
 Kirin,Ichiban,missing
 Klosterbrauerei,weissenohe Cannabis Club Sud,posted
 Kom beer,Milu,posted
-Konig,1973,wip
+Konig,1973_pilsen,posted
 Konig,Black,posted
 Konig,Blanche,posted
 Konig,Ludwig Weissbier Hell,missing

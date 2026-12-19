@@ -39,7 +39,7 @@ address: Carrer de Lleó, 33, 08911 Badalona, Barcelona
 position: 41.44925, 2.24717
 maps: https://maps.app.goo.gl/zrwE1ceK5UNTLbgM6
 rating: 5
-visited: 2026-09-25
+visited: 2026-12-04
 tags: carta extensa, tapas, catas
 instagram: 4pedres
 description: Precioso lugar con carta muy extensa y con gran variedad. Se puede comprar también.
@@ -109,6 +109,23 @@ instagram: maresmebrewery
 description: Fabrica de cerveza con restaurante con brasa Josper y eventos musicales y de cerveza.
 beers: Maresme Brewery,Baias Garagadoa,laser | Espiga,Maresme Brewery,Serving Hops
 
+id: konig
+name: Konig - Girona Nord
+type: restaurante
+country: spain
+province: Girona
+city: Girona
+address: Camí de la Font de l'Abat, 23, 17007 Girona
+position: 41.99349, 2.81791
+maps: https://maps.app.goo.gl/k9ZFPSdmvKC7Argr5
+rating: 4
+visited: 2026-12-12
+tags: Restaurante, tapas, jardin
+website: https://konig.cat/konig-girona-nord/
+instagram: konigrestaurantbar
+description: Restaurante de tapas con espectcular jardín, con carta de cervezas de importación y propias.
+beers: konig,1973 pilsen | konig,black | konig,blanche
+
 id: jardins_del_retiro_sitges
 name: Jardins del Retiro - Sitges
 type: restaurante
@@ -123,4 +140,4 @@ visited: 2026-12-06
 tags: Restaurante, tapas, jardin
 instagram: elsjardinsdelretiro
 description: Restaurante de tapas con jardín gestionado por la gnete de El Cable. Bonito y con cervezas de La Sitgetana.
-beers: la_sitgetana,trinitat
+beers: la sitgetana,trinitat
